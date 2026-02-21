@@ -64,4 +64,4 @@ npm run dev
 ## Submit
 
 - GitHub repo link
-- Unedited screen recording (upload to YouTube, Loom, Google Drive, etc.)
+- Unedited screen recording (upload to YouTube, Loom, Google Drive, etc.) 
